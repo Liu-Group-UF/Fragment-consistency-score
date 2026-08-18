@@ -1,0 +1,13 @@
+name: fragscore
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit
+  - xtb
+  - numpy
+  - scipy
+  - pandas
+  - ase
+  - dscribe
+  - morfeus-ml

@@ -1,0 +1,26 @@
+# aliphatic-rich (populate the 'inert' bond category)
+CCCCCCCC octane
+CCC(C)CC 3-methylpentane
+CCC1CCCCC1 ethylcyclohexane
+CCCCCC(=O)O hexanoic_acid
+CCCCCCCCCC(=O)O decanoic_acid
+CCCC(CCC)C(=O)O valproic_acid
+CCCCCC(=O)OC methyl_hexanoate
+CC(C)CCOC(C)=O isoamyl_acetate
+CCCCCOC(=O)CC pentyl_propanoate
+CCCCOCCCC dibutyl_ether
+CCCC(=O)CCC 4-heptanone
+CCCCC(CC)CO 2-ethylhexanol
+CC(C)=CCCC(C)=CCO geraniol
+CC(C)C1CCC(C)CC1O menthol
+CC(C)CC(N)C(=O)O leucine
+CCC(C)C(N)C(=O)O isoleucine
+# aromatic / functionalized (orthogonality + continuity with v1)
+CC(C)Cc1ccc(cc1)C(C)C(=O)O ibuprofen
+CC(=O)Oc1ccccc1C(=O)O aspirin
+CC(=O)Nc1ccc(O)cc1 paracetamol
+Cn1cnc2c1c(=O)n(C)c(=O)n2C caffeine
+CC(N)Cc1ccccc1 amphetamine
+NC(Cc1ccccc1)C(=O)O phenylalanine
+CCOC(=O)c1ccccc1 ethyl_benzoate
+COc1ccc2cc(ccc2c1)C(C)C(=O)O naproxen

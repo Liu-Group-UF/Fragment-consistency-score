@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# FCS run outputs
+fcs_scores.csv
+*_fragments_thr*.csv
+fcs.csv
+
+# regenerated benchmark databases (rebuild locally via curation/; not redistributed)
+data/*.smi
+
+# large raw source dumps for curation (download separately; not redistributed)
+curation/*.gz
+curation/*.txt.gz
+*_chemreps.txt.gz
+CID-SMILES.gz
+moses_dataset*.csv
+
+# scratch
+*.tmp
+.DS_Store
